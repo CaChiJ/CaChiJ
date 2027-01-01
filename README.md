@@ -4,9 +4,10 @@
 - Hanyang University / Bachelor of Computer Science / 2021.3 ~ Present
 
 ### 💼 Experience
-- GC Company(Yeogi Eottae) / Backend Developer · Intern / 2026.9 ~ Present
+- Samsung Electronics / Server Software Developer / 2027.2 ~
+- yeogi.com(GC Company) / Backend Developer · Intern / 2026.9 ~ 2026.12
 - Samsung Electronics / Server Software Developer · Intern / 2026.6 ~ 2026.8
-- Mathpresso(QANDA) / React Native Developer · Intern / 2025.11 ~ 2026.1
+- QANDA(Mathpresso) / React Native Developer · Intern / 2025.11 ~ 2026.1
 - LionRocket / Full-stack · Intern / 2025.6 ~ 2025.9
 
 ### 🏆 Awards & Programs
